@@ -21,3 +21,13 @@ What did I learn today?
 What did I struggle with?
 
 What should I improve tomorrow?
+
+
+## GitHub Setup
+
+- [x] Created GitHub account
+- [x] Configured Git on MacBook
+- [x] Connected GitHub repository
+- [x] Opened repository in VS Code
+
+
